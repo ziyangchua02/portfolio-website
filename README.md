@@ -1,2 +1,2 @@
 # portfolio-website
-for fun
+best opened on desktop
