@@ -1,0 +1,116 @@
+<head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap"
+    rel="stylesheet"
+  />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+  <title>ZY</title>
+</head>
+
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#projects">PROJECTS</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+  <div data-scroll-container>
+
+  <section id="home" class="section1" data-scroll-section>
+    <div class="flex_left_right">
+      <div class="content-left">
+        <div class="vertical-text-container">
+          <div class="vertical-text">START</div>
+          <div class="arrow-down">↓</div>
+        </div>
+      </div>
+      <div class="content-right">
+        <h1>ZI YANG</h1>
+        <p>PERSONAL WEBSITE</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section2" data-scroll-section>
+    <div class="section2-left" aria-hidden="true"></div>
+    <div class="section2-right">
+      <div class="section2-inner">
+        <h1>ABOUT ME</h1>
+        <p>
+          I enjoy working with <span class="highlight">electronics</span
+          ><span class="move-next">
+            & <span class="highlight">coding</span> , <br />
+            from <span class="highlight">prototyping</span> to
+            <span class="highlight">implementation</span>.</span
+          >
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section3" data-scroll-section>
+    <div class="section3-left">
+      <div class="section3-inner">
+        <h1>PROJECTS</h1>
+        <button>see all projects →</button>
+      </div>
+    </div>
+    <div class="section3-right">
+    <div class="image-grid">
+      <div class="grid-item">
+        <img src="assets/project1.jpg" alt="Project 1" />
+        <div class="project-info">
+          <h4>Airduino</h4>
+          <p>Built a drone from scratch, exploring wireless charging through a custom transmitter–receiver system and developing an autonomous control architecture using ROS 2 for modular communication and coordination.</p>
+        </div>
+      </div>
+      <div class="grid-item">
+        <img src="assets/project2.jpg" alt="Project 2" />
+        <div class="project-info">
+          <h4>Paxed</h4>
+          <p>Designed a non-intrusive crowd detection system by integrating 2D LiDAR with an ESP32, processing and clustering spatial data in Python, and creating a custom enclosure using Fusion 360.</p>
+        </div>
+      </div>
+    </div>
+  </section>    
+
+  <section class="section4" data-scroll-section>
+    <div class="section4-left">
+      <video class="section4-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="assets/vid.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <div class="section4-right">
+      <div class="section4-inner">
+        <h1>RESUME</h1>
+        <button>download →</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section5" data-scroll-section>
+    <div class="box1">
+    <h1>CONTACT ME</h1>
+      <div class="contact-links" aria-label="Contact links">
+        <a class="contact-link" href="zchua043@e.ntu.edu.sg" aria-label="Send email">
+          <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/chua-zi-yang/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg class="contact-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.5V10.7H5.77v6.8h2.57zM7.06 9.5a1.5 1.5 0 1 0 .001-3.001A1.5 1.5 0 0 0 7.06 9.5zM18.23 17.5v-3.4c0-1.95-1.04-2.86-2.43-2.86-1.12 0-1.62.63-1.9 1.07v-0.91h-2.56c.03.6 0 6.8 0 6.8h2.56v-3.79c0-.2.01-.39.07-.53.16-.39.52-.8 1.13-.8.8 0 1.12.6 1.12 1.48v3.64h2.56z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  </div>
+</body>
